@@ -1,1 +1,3 @@
 # Insurance Marketing Organization
+
+Smart contract system that enables insurance marketing organizations to manage their agent networks efficiently. Handles agent recruitment with tier levels and status tracking, delivers training through modular courses with completion tracking and certification thresholds, provides support services via a ticketing system with resolution workflows, and manages commission calculations with automatic payment tracking. The contract links agents to their training progress using composite keys and tracks total sales per agent for performance analytics. Commission amounts are calculated automatically based on configurable rates, and the system maintains payment status for accounting purposes.
